@@ -22,7 +22,9 @@ We believe this benchmark is a win-win situation; if no model can solve it, we c
 
 ## Evaluating the Benchmark
 
-The screenshots for the benchmark can be found in the `images` folder. The corresponding metadata, including the coordinates of the hitboxes, are stored in the `data.csv` file in the following format:
+**Status (January 2023):** this repository holds the idea and the format only. The screenshots and `data.csv` described below have not been uploaded yet (see TODO).
+
+The screenshots are planned to go in an `images` folder, with the metadata, including the coordinates of the hitboxes, in a `data.csv` file in the following format:
 
 > name_of_screenshot.png,0.5,0.5,0.52,0.52
 
